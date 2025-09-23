@@ -3,7 +3,7 @@ services:
     name: d-nothi-backend
     runtime: node
     plan: free
-    buildCommand: npm uninstall bcrypt && npm install bcryptjs @types/bcryptjs && npm run build
+    buildCommand: rm -rf node_modules dist && npm install && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_ENV
