@@ -4,7 +4,7 @@ import { Task } from '../models/Task';
 import { Leave } from '../models/Leave';
 import { Dropdown } from '../models/Dropdown';
 import { Permission } from '../models/Permission';
-import bcrypt from 'bcrypt';
+import bcrypt from 'bcryptjs';
 
 const SALT_ROUNDS = 12;
 

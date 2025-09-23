@@ -1,7 +1,7 @@
 import { sequelize } from './connection';
 import { User } from '../models/User';
 import { Dropdown } from '../models/Dropdown';
-import bcrypt from 'bcrypt';
+import bcrypt from 'bcryptjs';
 
 const SALT_ROUNDS = 12;
 
